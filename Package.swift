@@ -47,18 +47,18 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BuzzvilSDK",
-      url: "https://storage.googleapis.com/buzzvil-client-app/bab-ios/61003-180/BuzzvilSDK.zip",
-      checksum: "6f7d677dca4e4519d9b9eda12d1200ff77be138b5e4e4ac1b91b784cbddd7774"
+      url: "https://storage.googleapis.com/buzzvil-client-app/bab-ios/61004-187/BuzzvilSDK.zip",
+      checksum: "bc1239a8a53e0439420642925cf0a15372a2a13ffc5db3515d7413172acd6812"
     ),
     .binaryTarget(
       name: "BuzzAdBenefitSDK",
-      url: "https://storage.googleapis.com/buzzvil-client-app/bab-ios/61003-180/BuzzAdBenefitSDK.zip",
-      checksum: "167ab54d62b4acc942100756178fa0a30e7697a273db581703d99b342bb463a0"
+      url: "https://storage.googleapis.com/buzzvil-client-app/bab-ios/61004-187/BuzzAdBenefitSDK.zip",
+      checksum: "7f178821f0f2203b0c5c0ce584c1da2a9c200efa6d204a847e9896a0fbf42c6e"
     ),
     .binaryTarget(
       name: "BuzzAvatyeAdCash",
-      url: "https://storage.googleapis.com/buzzvil-client-app/bab-ios/61003-180/BuzzAvatyeAdCash.zip",
-      checksum: "22a901dbc3a0845f756c2ac55373d9999f5cb9b5c85b76d444207ef20ba04b18"
+      url: "https://storage.googleapis.com/buzzvil-client-app/bab-ios/61004-187/BuzzAvatyeAdCash.zip",
+      checksum: "39fb051014ed2de1a34b3532f18fc1f7b04302d55ae2b301397a7be666e66b11"
     ),
   ],
   swiftLanguageVersions: [
